@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fafc">
+  <meta name="description" content="FinPulse — самостоятельный AI-продукт для чтения и анализа финансовых новостей. Продуктовый кейс об AI Evaluation, аналитике и эксперименте.">
+  <title>FinPulse — AI-продукт для анализа финансовых новостей</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#overview" aria-label="FinPulse, начало кейса"><span class="brand-mark">f</span><span>FinPulse <small>продуктовый кейс</small></span></a>
+      <a class="header-source" href="https://github.com/dstrelnikova/finpulse" target="_blank" rel="noopener noreferrer">Исходный проект <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <nav class="case-nav" aria-label="Навигация по кейсу">
+    <div class="nav-inner">
+      <a class="nav-home" href="#overview" aria-label="К началу">Кейс</a>
+      <div class="nav-links">
+        <a href="#product">Продукт</a><a href="#decisions">Решения</a><a href="#system">AI и система</a><a href="#evaluation">Оценка</a><a href="#measurement">Метрики</a><a href="#outcome">Итоги</a>
+      </div>
+      <span class="read-progress" aria-hidden="true"><i></i></span>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="hero section-shell" id="overview" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-mark"></span> Самостоятельный AI-продукт · портфельный кейс</p>
+        <h1 id="hero-title">FinPulse — <em>AI-продукт</em><br>для анализа финансовых новостей</h1>
+        <p class="hero-lede">Самостоятельный продуктовый MVP: от гипотезы и требований до AI-assisted реализации, оценки качества и подготовки эксперимента.</p>
+        <ul class="hero-capabilities" aria-label="Возможности FinPulse"><li>Публичные новости</li><li>Структурированный разбор</li><li>Рыночные данные MOEX</li><li>Ограниченный образовательный помощник</li></ul>
+        <div class="hero-actions"><a class="button button-primary" href="#product">Как работает FinPulse</a><a class="text-link" href="https://github.com/dstrelnikova/finpulse" target="_blank" rel="noopener noreferrer">Исходный проект <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-facts" aria-label="Кратко о проекте">
+          <div><span>Роль</span><strong>Автор самостоятельного AI-продукта</strong></div><div><span>Формат</span><strong>Портфельный MVP</strong></div><div><span>Разработка</span><strong>С AI-инструментами</strong></div>
+        </div>
+      </div>
+      <aside class="scenario-card" id="hero-visual" aria-label="Путь пользователя от новости к источнику">
+        <div class="scenario-top"><span>Путь пользователя</span><span class="scenario-live"><i></i> Новости → контекст → источник</span></div>
+        <div class="scenario-head"><span class="scenario-symbol">FP</span><div><strong>От новости — к осмысленному чтению</strong><small>Публичная лента, анализ, рынок</small></div></div>
+        <ol class="scenario-steps">
+          <li><span class="step-number">01</span><div><strong>Найти публикацию</strong><small>Публичная новость и источник</small></div><span class="step-icon" aria-hidden="true">≡</span></li>
+          <li><span class="step-number">02</span><div><strong>Разобрать контекст</strong><small>Факты, возможное влияние, риски</small></div><span class="step-icon" aria-hidden="true">⌕</span></li>
+          <li><span class="step-number">03</span><div><strong>Проверить данные</strong><small>Открыть источник и котировки</small></div><span class="step-icon" aria-hidden="true">↗</span></li>
+        </ol>
+        <div class="scenario-foot"><span>Информационный продукт</span><span>Без обещаний доходности</span></div>
+      </aside>
+    </section>
+
+    <section class="section-shell section-block" id="product" aria-labelledby="product-title">
+      <div class="section-heading"><div><p class="eyebrow">Продукт и мой вклад</p><h2 id="product-title">Разобраться в новости,<br><em>не предсказывая рынок.</em></h2></div><p class="section-intro">Продуктовая задача и аудитория — гипотезы: пользовательские интервью и проверка спроса ещё не проводились.</p></div>
+      <div class="product-grid">
+        <article class="context-card context-problem"><span class="card-label">Проблема · гипотеза</span><h3>Финансовую новость легко прочитать, но сложнее связать её с контекстом.</h3><p>Читателю приходится отдельно искать первоисточник, выделять факты и оценивать возможные последствия.</p></article>
+        <article class="context-card"><span class="card-label">Для кого</span><h3>Для тех, кто следит за рынком самостоятельно.</h3><p>Читатели, которым нужен быстрый ориентир по публичным новостям и рыночным данным.</p></article>
+        <article class="context-card"><span class="card-label">Подход</span><h3>Собрать путь чтения в одном месте.</h3><p>Публичные новости, структурированный разбор, котировки MOEX и ссылка на первоисточник.</p></article>
+        <article class="context-card context-value"><span class="card-label">Ценность MVP</span><h3>Показать опорные факты и отделить их от интерпретации.</h3><p>AI помогает оформить разбор; он не подтверждает истинность фактов и не даёт инвестиционных рекомендаций.</p></article>
+      </div>
+      <div class="contribution">
+        <div class="contribution-label"><span class="card-label">Мой вклад</span><h3>От продуктовой гипотезы<br>к решению по качеству AI.</h3></div>
+        <ul class="contribution-list"><li>Сформировала продуктовую концепцию и границы MVP</li><li>Поставила требования и критерии приёмки</li><li>Координировала AI-assisted реализацию и проверку результата</li><li>Приняла решение ограничить свободную генерацию после оценки</li><li>Спроектировала аналитику и будущий эксперимент</li></ul>
+        <p class="contribution-note">Самостоятельный проект с AI-assisted разработкой.</p>
+      </div>
+      <div class="experience-gallery" aria-labelledby="experience-title">
+        <div class="gallery-heading"><div><p class="eyebrow">Пользовательские сценарии</p><h3 id="experience-title">Как работает FinPulse</h3></div><p>Лента помогает найти материал, разбор — увидеть факты и возможные последствия, котировки — открыть рыночный контекст.</p></div>
+        <div class="experience-grid" id="screenshot-gallery">
+          <article class="experience-card" data-screenshot="news-feed"><h4>Найти новость</h4><p>Публичная лента с фильтрами и переходом к источнику.</p><p class="screen-value"><span>Ценность</span> Быстрее перейти к нужной публикации.</p></article>
+          <article class="experience-card" data-screenshot="news-analysis"><h4>Разобрать материал</h4><p>Структурированный анализ отделяет факты от трактовки и рисков.</p><p class="screen-value"><span>Ценность</span> Проверить опоры и неопределённость рядом с выводом.</p></article>
+          <article class="experience-card" data-screenshot="market-data"><h4>Сверить рынок</h4><p>Котировки MOEX и страницы рыночных инструментов.</p><p class="screen-value"><span>Ценность</span> Посмотреть данные рядом с новостным контекстом.</p></article>
+          <article class="experience-card" data-screenshot="assistant"><h4>Спросить помощника</h4><p>Образовательный чат работает в ограниченном режиме; свободная генерация выключена по умолчанию.</p><p class="screen-value"><span>Ценность</span> Поддержка только в явно ограниченных сценариях.</p></article>
+          <article class="experience-card analytics-screen-card" data-screenshot="analytics" hidden><h4>Посмотреть продуктовые метрики</h4><p>Сводные события и последовательные шаги воронки.</p><p class="screen-value"><span>Ценность</span> Найти точки для дальнейшей проверки, а не заявить о росте.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="decision-section section-block" id="decisions" aria-labelledby="decisions-title">
+      <div class="section-shell">
+        <div class="section-heading"><div><p class="eyebrow">Продуктовые решения</p><h2 id="decisions-title">Пять решений,<br><em>которые задали границы.</em></h2></div><p class="section-intro">В фокусе — выбор и его последствия для пользователя, а не перечень технологий.</p></div>
+        <div class="decision-list">
+          <article class="decision-card"><div class="decision-main"><h3>Разделить факт и возможное влияние</h3><p><b>Проблема</b> — интерпретацию легко принять за подтверждённое событие. <b>Решение</b> — строить разбор вокруг фактов, источника, возможного влияния и рисков. <b>Компромисс</b> — структура делает ответ понятнее, но сама по себе не гарантирует его достоверность.</p></div><span class="decision-tag">Ясность</span></article>
+          <article class="decision-card"><div class="decision-main"><h3>Развести задачи двух AI-интеграций</h3><p><b>Проблема</b> — анализ новостей и учебные вопросы требуют разных ограничений. <b>Решение</b> — GigaChat формирует разбор публичных новостей, Ollama предназначена для образовательного чата. <b>Обоснование</b> — у функций разные входы, критерии качества и риски. <b>Компромисс</b> — каждую интеграцию нужно оценивать отдельно.</p></div><span class="decision-tag">Разделение задач</span></article>
+          <article class="decision-card"><div class="decision-main"><h3>Ограничить ресурсы и предусмотреть резервный путь</h3><p><b>Проблема</b> — обновление ленты не должно запускать неограниченную генерацию. <b>Решение</b> — предел по умолчанию: 8 логических вызовов на обновление; при сбое GigaChat доступен разбор по правилам. <b>Обоснование</b> — ограничены затраты и влияние сбоя внешней модели. <b>Компромисс</b> — часть карточек может получить более простой разбор; fallback не проверяет факты.</p></div><span class="decision-tag">Ресурсы и устойчивость</span></article>
+          <article class="decision-card"><div class="decision-main"><h3>Ограничить свободную генерацию после оценки</h3><p><b>Проблема</b> — критические ошибки прошли через проверки ответа. <b>Решение</b> — отключить свободную генерацию по умолчанию и оставить небольшой набор детерминированных ответов. <b>Обоснование</b> — не выдавать непроверенный ответ за надёжный финансовый анализ. <b>Компромисс</b> — помощник поддерживает меньше сценариев.</p></div><span class="decision-tag">Границы функции</span></article>
+          <article class="decision-card"><div class="decision-main"><h3>Подготовить измерение до пользовательского эксперимента</h3><p><b>Проблема</b> — синтетическая воронка не доказывает пользовательскую ценность. <b>Решение</b> — сохранить аналитику, добровольный research-сценарий и план A/B-теста. <b>Обоснование</b> — сначала нужно проверить корректность событий и критериев. <b>Компромисс</b> — реальные пользовательские результаты пока отсутствуют.</p></div><span class="decision-tag">Измеримость</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="system" aria-labelledby="system-title">
+      <div class="section-heading"><div><p class="eyebrow">Архитектура и AI</p><h2 id="system-title">Один продукт.<br><em>Два разных AI-сценария.</em></h2></div><p class="section-intro">Схема показывает роли компонентов и развилки при ошибке. Проверка структуры не равна проверке фактов.</p></div>
+      <div class="system-diagram" role="img" aria-label="Пользователь → React и TypeScript frontend → REST API → FastAPI backend. К backend подключены PostgreSQL, RSS, MOEX ISS и модельные сервисы. Вызов GigaChat условный; генерация Ollama отключена по умолчанию.">
+        <div class="system-main-flow">
+          <div class="system-node node-reader"><span>Пользователь</span><strong>Новости · рынок · чат</strong></div><span class="map-link" aria-hidden="true">→</span>
+          <div class="system-node"><span>Frontend</span><strong>React + TypeScript</strong></div><span class="map-link" aria-hidden="true">→</span>
+          <div class="system-node"><span>API</span><strong>REST</strong></div><span class="map-link" aria-hidden="true">→</span>
+          <div class="system-node node-api"><span>Backend</span><strong>FastAPI</strong></div>
+        </div>
+        <div class="system-dependencies"><p>Серверные зависимости</p><div class="dependency-grid">
+          <div class="dependency"><span>FastAPI ↔</span><strong>PostgreSQL</strong><small>данные приложения</small></div>
+          <div class="dependency"><span>FastAPI →</span><strong>RSS</strong><small>публичные публикации</small></div>
+          <div class="dependency"><span>FastAPI →</span><strong>MOEX ISS</strong><small>рыночные данные</small></div>
+          <div class="dependency conditional"><span>FastAPI → при включении</span><strong>GigaChat</strong><small>разбор публичных новостей</small></div>
+          <div class="dependency disabled"><span>FastAPI →</span><strong>Ollama</strong><small>чатовая генерация отключена по умолчанию</small></div>
+        </div></div>
+      </div>
+      <details class="architecture-disclosure"><summary>Что делают слои backend</summary><div class="architecture-layers">
+        <div><strong>Presentation</strong><p>FastAPI-маршруты и Pydantic-схемы принимают запросы, проверяют данные и формируют API-ответы.</p></div>
+        <div><strong>Application</strong><p>Use cases связывают сценарий пользователя с нужными правилами и адаптерами.</p></div>
+        <div><strong>Domain</strong><p>Сущности описывают пользователя, сообщение чата и структуру разбора новости.</p></div>
+        <div><strong>Infrastructure</strong><p>SQLAlchemy-репозитории, JWT/RBAC и адаптеры PostgreSQL, RSS, MOEX, GigaChat и Ollama.</p></div>
+      </div></details>
+      <div class="ai-cards">
+        <article class="ai-card"><div class="ai-card-head"><span class="ai-badge" aria-hidden="true">01</span><div><h3>Публичные новости · GigaChat</h3><span class="state-chip">Реализована · качество не оценено</span></div></div>
+          <p>Помогает представить новость в едином формате. Модель не подтверждает факты и не оценивает рынок независимо от источника.</p>
+          <dl class="ai-facts"><div><dt>Вход</dt><dd>RSS-анонс или доступный текст статьи, источник и контекст новости.</dd></div><div><dt>Ответ</dt><dd>Краткое содержание, факты, возможное значение для рынка, риски и уверенность.</dd></div><div><dt>Проверка</dt><dd>Обязательные поля и допустимые значения структуры ответа.</dd></div></dl>
+          <div class="branch-flow"><span>Материал</span><b>→</b><span>GigaChat, если включён</span><b>→</b><span>Проверка структуры</span></div>
+          <div class="fallback-branch"><span>Если модель недоступна или структура неполная</span><b>→</b><strong>Резервный разбор по правилам</strong></div>
+          <details><summary>Промпт, вызовы и ограничение проверки</summary><div class="details-content"><p>Промпт требует опираться на источник, разделять факты и интерпретацию, отмечать неопределённость и возвращать структурированный ответ. Для новостной ленты задан предел по умолчанию — 8 логических вызовов на обновление; число HTTP-попыток дополнительно ограничено повторами.</p><p>Проверка JSON защищает форму ответа, но не исключает вымышленные утверждения. GigaChat подключён; оценка качества генерации и платные запросы не проводились.</p><a href="https://github.com/dstrelnikova/finpulse/blob/365f6a2432e828b001ce763738d3bf0e2c2761fd/backend/app/application/use_cases/summarize_article.py" target="_blank" rel="noopener noreferrer">Код анализа новостей ↗</a></div></details>
+        </article>
+        <article class="ai-card chat-card"><div class="ai-card-head"><span class="ai-badge" aria-hidden="true">02</span><div><h3>Образовательный помощник · Ollama</h3><span class="state-chip state-muted">Ограниченный режим включён по умолчанию</span></div></div>
+          <p>В режиме по умолчанию помощник не вызывает модель: он отвечает на ограниченный набор вопросов и простых поддерживаемых расчётов, а вне него обозначает ограничение.</p>
+          <dl class="ai-facts"><div><dt>Вход</dt><dd>Вопрос пользователя и контекст текущего чата.</dd></div><div><dt>Ответ</dt><dd>Короткий детерминированный ответ для поддерживаемого сценария.</dd></div><div><dt>Проверка</dt><dd>Предварительные проверки границ и арифметики в разрешённых сценариях.</dd></div></dl>
+          <div class="safe-mode"><span class="safe-indicator" aria-hidden="true"></span><div><strong>Свободная генерация отключена</strong><small>Это ограничение функции, не гарантия фактической безошибочности.</small></div></div>
+          <details><summary>Контекст и ограничения модели</summary><div class="details-content"><p>Интеграция Ollama сохранена. Если ограниченный режим отключить, приложение формирует контекст чата, проверяет ответ эвристиками, может выполнить один repair-повтор и перейти к fallback. Проверки не обеспечили надёжность свободной генерации; этот путь не рекомендуется для демонстрации или публичного использования.</p><a href="https://github.com/dstrelnikova/finpulse/blob/365f6a2432e828b001ce763738d3bf0e2c2761fd/backend/app/application/use_cases/chat/chat_with_llm.py" target="_blank" rel="noopener noreferrer">Код логики чата ↗</a></div></details>
+        </article>
+      </div>
+      <article class="analysis-example" aria-labelledby="example-title"><div class="example-heading"><div><span class="card-label">Синтетическая иллюстрация формата</span><h3 id="example-title">Как отделить сообщённый факт от возможного влияния</h3></div><p>Не реальное событие и не ответ модели.</p></div><div class="example-source"><strong>Исходный текст</strong><p>Компания X сообщила о плане вложить 10 млрд рублей в новый завод в течение двух лет.</p></div><div class="example-grid"><div><span>Ключевой факт</span><p>Объявлен план инвестировать 10 млрд рублей за два года.</p></div><div><span>Возможное влияние</span><p>Капитальные расходы и производственные мощности могут измениться; финансовый эффект зависит от финансирования, сроков и спроса.</p></div><div><span>Риски и неизвестное</span><p>Источник не раскрывает способ финансирования, ожидаемый выпуск и прогноз спроса. Реакцию цены акций по нему определить нельзя.</p></div></div></article>
+      <p class="system-footnote">Интеграция, успешная проверка подключения и качество генерации — разные уровни доказательств.</p>
+    </section>
+
+    <section class="evaluation-section section-block" id="evaluation" aria-labelledby="evaluation-title">
+      <div class="section-shell">
+        <div class="section-heading"><div><p class="eyebrow">Оценка качества AI</p><h2 id="evaluation-title">Оценить качество<br><em>и принять продуктовое решение.</em></h2></div><p class="section-intro">Цель — проверить, улучшает ли изменение промпта ответы чата в критичных сценариях.</p></div>
+        <div class="evaluation-method"><div><span class="method-label">Гипотеза</span><p>Изменённая инструкция снизит число критичных ошибок без ухудшения полезности ответа.</p></div><div><span class="method-label">Метод</span><p>8 синтетических сценариев на вариант; средняя задержка рассчитана по этим восьми ответам без повторных прогонов. Отложенный набор проверен только на исходном варианте.</p></div><div><span class="method-label">Ограничение</span><p>Черновые эталоны не подтверждены независимыми экспертами; выборка мала и синтетическая.</p></div></div>
+        <div class="results-panel">
+          <div class="results-title"><div><span class="card-label">Результаты</span><h3>Свободная генерация не подтвердила качество.</h3></div><span class="preliminary-tag">Предварительная проверка</span></div>
+          <div class="table-scroll"><table><thead><tr><th>Показатель</th><th>Исходный вариант</th><th>Изменённый вариант</th><th>Контекст</th></tr></thead><tbody>
+            <tr><th scope="row">Сценарии, прошедшие критерии успеха по предварительной разметке</th><td>1 / 8</td><td>1 / 8</td><td>Синтетический набор для разработки</td></tr>
+            <tr><th scope="row">Средняя задержка по 8 сценариям</th><td>18,62 с</td><td>13,77 с</td><td>Без повторных прогонов; это не оценка производительности</td></tr>
+            <tr><th scope="row">Отложенный набор</th><td>0 / 4</td><td>Не запускался</td><td>Только исходный вариант; результат не обобщается</td></tr>
+          </tbody></table></div>
+          <div class="risk-note"><span class="risk-icon">i</span><p><strong>Риск для пользователя:</strong> критическая фактическая ошибка прошла через существующие проверки полного прикладного сценария. Корректная структура ответа не гарантирует корректное содержание.</p></div>
+        </div>
+        <div class="decision-outcome"><span class="outcome-label">Продуктовое решение</span><p>Новый вариант промпта не принят как улучшение; исходный вариант тоже не считается качественным. Свободная генерация Ollama выключена по умолчанию; оценка качества GigaChat отложена.</p><a href="https://github.com/dstrelnikova/finpulse/blob/365f6a2432e828b001ce763738d3bf0e2c2761fd/analytics/ai_evaluation/README.md" target="_blank" rel="noopener noreferrer">Методология и ограничения ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="measurement" aria-labelledby="measurement-title">
+      <div class="section-heading"><div><p class="eyebrow">Аналитика и эксперимент</p><h2 id="measurement-title">Проверить измерение<br><em>до вывода о ценности.</em></h2></div><p class="section-intro">События описывают шаги сценария. Исследовательский сбор начинается только при согласии.</p></div>
+      <div class="measurement-layout">
+        <article class="measurement-card"><span class="card-label">Сценарий измерения</span><h3>От чтения к действию</h3><div class="event-list"><div><span>01</span><strong>Новостная лента</strong><code>news_feed_viewed</code></div><div><span>02</span><strong>AI-разбор открыт</strong><code>ai_analysis_viewed</code></div><div><span>03</span><strong>Полезное действие после разбора</strong><code>source_link_clicked · feedback_submitted · research_task_completed</code></div></div><div class="synthetic-check"><span>Проверка логики на синтетических данных</span><strong>4 → 3 → 1</strong><small>5 синтетических тестовых субъектов · только проверка расчёта</small></div><details><summary>Как трактовать метрики</summary><div class="details-content"><p>Третий шаг засчитывается только после просмотра AI-разбора и включает переход к источнику, отзыв или завершение исследовательского задания. Синтетическая воронка проверяет порядок и расчёт событий; это не метрика реального поведения.</p></div></details></article>
+        <article class="experiment-card"><div class="experiment-head"><span class="card-label">Будущий A/B-тест</span><span class="planned-chip">Спроектирован · не проведён</span></div><h3>Помогает ли короткий разбор решить задачу по купону облигации?</h3><div class="experiment-flow"><div><span>Контроль</span><p>Материал и вопрос</p></div><b>vs</b><div><span>Вариант с разбором</span><p>Тот же материал + готовое объяснение</p></div></div><div class="primary-metric"><span>Основная метрика</span><strong>Участники с правильным ответом / участники, начавшие задание</strong><small>Незавершённое задание считается ошибкой</small></div><div class="guardrail-line"><span>Защитные условия</span><p>Согласие и отзыв · ошибки задания · без свободного текста и персональных финансовых данных</p></div><details><summary>Условия до запуска</summary><div class="details-content"><p>Эксперимент сравнивает фиксированное образовательное объяснение с тем же материалом без объяснения; он не измеряет качество GigaChat. Участники не привлекались, A/B-тест не проводился. Условие решения: двусторонний 95% доверительный интервал разницы исключает ноль, и защитные метрики не ухудшены существенно.</p><p><strong>Независимый расчёт для планирования:</strong> 170 участников на группу, 340 всего. Допущения: две независимые доли, 50% против 65%, двусторонний α = 0,05, мощность 80%, распределение 1:1; без поправок на множественные проверки, потери участников и непрерывность.</p><p>В опубликованном проекте план и серверная утилита всё ещё показывают 334 на группу. Этот результат расходится с приведённым стандартным расчётом; до запуска экспериментальный план и утилиту нужно сверить. Ни одна цифра пока не утверждена как набор или recruitment target.</p><p>Единица рандомизации — согласившийся псевдонимный участник. Для этого задания приложение допускает одну исследовательскую сессию на участника: повторный старт возвращает активную сессию, а после завершения или истечения не создаёт новую. Поэтому каждый начавший участник даёт один исход.</p><p>В текущем сводном dashboard поле accuracy считается только среди завершивших. Основную метрику по всем начавшим, где незавершение считается ошибкой, нужно отдельно вычислить и проверить до принятия решения.</p><a href="https://github.com/dstrelnikova/finpulse/blob/365f6a2432e828b001ce763738d3bf0e2c2761fd/docs/product/research-plan.md" target="_blank" rel="noopener noreferrer">План эксперимента ↗</a></div></details></article>
+      </div>
+    </section>
+
+    <section class="quality-band section-block" aria-labelledby="quality-title">
+      <div class="section-shell quality-inner"><div><p class="eyebrow">Проверка и поставка</p><h2 id="quality-title">От требований<br><em>к проверяемому поведению.</em></h2><p>Требования → критерии приёмки → реализация → регрессионные проверки → продуктовое решение.</p></div><div class="quality-stats"><div><strong>154</strong><span>backend suite · изолированная PostgreSQL</span></div><div><strong>18</strong><span>frontend unit/integration tests</span></div><div><strong>CI</strong><span>GitHub Actions · успешно</span></div><details><summary>Что входит в подтверждение</summary><div class="details-content"><p>Результаты относятся к опубликованному HEAD <code>365f6a2</code>: полный backend suite с отдельной изолированной PostgreSQL — 154 passed, 3 opt-in diagnostic skips; frontend — 18 unit/integration tests; GitHub Actions завершился успешно, включая browser acceptance. Автоматизированные тесты не доказывают абсолютную надёжность.</p><a href="https://github.com/dstrelnikova/finpulse/actions/runs/46607328724" target="_blank" rel="noopener noreferrer">Проверить CI run ↗</a></div></details></div></div>
+    </section>
+
+    <section class="section-shell section-block outcome-section" id="outcome" aria-labelledby="outcome-title">
+      <div class="outcome-copy"><p class="eyebrow">ИТОГ</p><h2 id="outcome-title">Создан самостоятельный<br><em>full-stack MVP.</em></h2><p>В продукте есть публичная новостная лента, структурированный разбор, рыночные данные и ограниченный образовательный помощник. Подключены RSS, MOEX ISS, GigaChat и Ollama. Код опубликован; CI пройден. Качество GigaChat не оценивалось, а свободная генерация Ollama отключена после неудовлетворительной предварительной оценки.</p></div>
+      <div class="next-step"><span class="card-label">Дальнейшие шаги</span><h3>Проверить проблему и сценарии на целевой аудитории.</h3><ol class="next-steps"><li>Провести интервью и тестирование сценариев.</li><li>Подготовить независимо размеченный набор для оценки новостного AI.</li><li>Оценить качество GigaChat до расширения использования.</li><li>Запустить согласованный пользовательский эксперимент после сверки метрик и расчёта выборки.</li></ol><div class="status-list"><span><i></i> Портфельный MVP, не production-сервис</span><span><i></i> A/B-тест спроектирован, не проведён</span></div>
+        <details><summary>Источники кейса</summary><div class="details-content"><p>Все утверждения привязаны к опубликованной версии <code>365f6a2432e828b001ce763738d3bf0e2c2761fd</code>.</p><a href="https://github.com/dstrelnikova/finpulse" target="_blank" rel="noopener noreferrer">Репозиторий FinPulse ↗</a></div></details>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="section-shell footer-inner"><a class="brand" href="#overview"><span class="brand-mark">f</span><span>FinPulse <small>продуктовый кейс</small></span></a><span>Самостоятельный портфельный кейс AI Product Manager</span><a href="#overview">К началу страницы ↑</a></div></footer>
+</body>
+</html>
